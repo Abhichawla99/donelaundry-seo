@@ -1,0 +1,240 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://donelaundry.com/services/wash-and-fold#service",
+      "name": "Wash and Fold Service",
+      "description": "Professional wash and fold laundry service in Calgary. We handle your everyday clothing and linens with care, using premium detergents and fabric softeners.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "serviceType": "Laundry Service",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary"
+        },
+        {
+          "@type": "City", 
+          "name": "Airdrie"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "2.50",
+        "priceCurrency": "CAD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "2.50",
+          "priceCurrency": "CAD",
+          "unitText": "per pound"
+        },
+        "availability": "https://schema.org/InStock"
+      },
+      "serviceOutput": {
+        "@type": "Product",
+        "name": "Clean, Folded Laundry"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Wash and Fold Options",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Standard Wash & Fold",
+            "description": "Regular wash, dry, and fold service"
+          },
+          {
+            "@type": "Offer", 
+            "name": "Delicate Wash & Fold",
+            "description": "Gentle care for delicate fabrics"
+          },
+          {
+            "@type": "Offer",
+            "name": "Express Wash & Fold", 
+            "description": "Same-day wash and fold service"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://donelaundry.com/services/dry-cleaning#service", 
+      "name": "Dry Cleaning Service",
+      "description": "Expert dry cleaning service in Calgary for suits, dresses, coats, and delicate garments. Professional grade solvents and equipment ensure your clothes look their best.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "serviceType": "Dry Cleaning",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary"
+        },
+        {
+          "@type": "City",
+          "name": "Airdrie" 
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceRange": "$8-$25",
+        "priceCurrency": "CAD",
+        "availability": "https://schema.org/InStock"
+      },
+      "serviceOutput": {
+        "@type": "Product",
+        "name": "Professionally Dry Cleaned Garments"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Dry Cleaning Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Business Suits",
+            "description": "Professional dry cleaning for business attire"
+          },
+          {
+            "@type": "Offer",
+            "name": "Formal Wear",
+            "description": "Specialized care for evening gowns and formal attire"
+          },
+          {
+            "@type": "Offer", 
+            "name": "Leather & Suede",
+            "description": "Expert cleaning for leather and suede garments"
+          },
+          {
+            "@type": "Offer",
+            "name": "Wedding Dress Preservation",
+            "description": "Specialized cleaning and preservation for wedding dresses"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://donelaundry.com/services/pickup-delivery#service",
+      "name": "Pickup and Delivery Service", 
+      "description": "Convenient laundry pickup and delivery service throughout Calgary and surrounding areas. Schedule online and we'll handle the rest.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "serviceType": "Delivery Service",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary"
+        },
+        {
+          "@type": "City",
+          "name": "Airdrie"
+        },
+        {
+          "@type": "City",
+          "name": "Cochrane"
+        },
+        {
+          "@type": "City", 
+          "name": "Okotoks"
+        },
+        {
+          "@type": "City",
+          "name": "Chestermere"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD",
+        "description": "Free pickup and delivery on orders over $25",
+        "eligibilityToWorkStatus": "Free on orders over $25",
+        "availability": "https://schema.org/InStock"
+      },
+      "serviceOutput": {
+        "@type": "Service",
+        "name": "Door-to-Door Laundry Service"
+      },
+      "hoursAvailable": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification", 
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://donelaundry.com/services/commercial#service",
+      "name": "Commercial Laundry Service",
+      "description": "Large-scale commercial laundry services for hotels, restaurants, spas, salons, and other businesses in Calgary. Reliable, professional service with quick turnaround times.",
+      "provider": {
+        "@type": "LocalBusiness", 
+        "@id": "https://donelaundry.com/#business"
+      },
+      "serviceType": "Commercial Laundry Service",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Hotels, Restaurants, Spas, Salons, Healthcare Facilities"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Calgary"
+        },
+        {
+          "@type": "City",
+          "name": "Airdrie"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "description": "Volume pricing available for commercial accounts",
+        "priceCurrency": "CAD",
+        "availability": "https://schema.org/InStock"
+      },
+      "serviceOutput": {
+        "@type": "Product", 
+        "name": "Commercial Grade Clean Linens and Uniforms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Commercial Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Hotel Linen Service",
+            "description": "Complete linen service for hotels and hospitality"
+          },
+          {
+            "@type": "Offer",
+            "name": "Restaurant Uniform Cleaning", 
+            "description": "Professional cleaning for restaurant uniforms and aprons"
+          },
+          {
+            "@type": "Offer",
+            "name": "Spa Towel Service",
+            "description": "Specialized cleaning for spa and wellness center towels"
+          },
+          {
+            "@type": "Offer",
+            "name": "Healthcare Linen Service",
+            "description": "Medical-grade cleaning for healthcare facilities"
+          }
+        ]
+      }
+    }
+  ]
+}

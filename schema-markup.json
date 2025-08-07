@@ -1,0 +1,169 @@
+{
+  "homepage_schema": {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Done Laundry",
+    "image": "https://donelaundry.com/logo.png",
+    "url": "https://donelaundry.com",
+    "telephone": "587-804-9266",
+    "email": "info@donelaundry.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "addressCountry": "CA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "51.0447",
+      "longitude": "-114.0719"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Calgary",
+        "addressRegion": "AB"
+      },
+      {
+        "@type": "City", 
+        "name": "Airdrie",
+        "addressRegion": "AB"
+      }
+    ],
+    "priceRange": "$$",
+    "openingHours": "Mo-Su 07:00-22:00",
+    "serviceType": "Laundry and Dry Cleaning Service",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Laundry Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Wash and Fold Service",
+            "description": "Professional wash and fold laundry service with pickup and delivery"
+          }
+        },
+        {
+          "@type": "Offer", 
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Dry Cleaning Service",
+            "description": "Professional dry cleaning with convenient pickup and delivery"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service", 
+            "name": "Commercial Laundry",
+            "description": "Commercial laundry solutions for businesses in Calgary"
+          }
+        }
+      ]
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "127"
+    }
+  },
+  
+  "service_page_schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Done Laundry",
+      "url": "https://donelaundry.com"
+    },
+    "areaServed": [
+      "Calgary, AB",
+      "Airdrie, AB"
+    ],
+    "availableChannel": {
+      "@type": "ServiceChannel",
+      "serviceUrl": "https://donelaundry.com",
+      "servicePhone": "587-804-9266"
+    }
+  },
+
+  "faq_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What areas in Calgary do you serve?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We provide laundry pickup and delivery service throughout Calgary including downtown, NW, SW, NE, and SE quadrants, as well as Airdrie."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does laundry service cost in Calgary?",
+        "acceptedAnswer": {
+          "@type": "Answer", 
+          "text": "Our wash and fold service starts at competitive rates with transparent pricing. Contact us for a custom quote based on your specific needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer same-day laundry service?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, we offer same-day laundry service in Calgary for orders placed before 10 AM, subject to availability."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What types of items can you clean?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We handle regular laundry, delicate items, comforters, and offer professional dry cleaning services for suits, dresses, and specialty items."
+        }
+      }
+    ]
+  },
+
+  "breadcrumb_schema": {
+    "@context": "https://schema.org", 
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://donelaundry.com"
+      },
+      {
+        "@type": "ListItem", 
+        "position": 2,
+        "name": "Services",
+        "item": "https://donelaundry.com/services"
+      }
+    ]
+  },
+
+  "organization_schema": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Done Laundry",
+    "url": "https://donelaundry.com",
+    "logo": "https://donelaundry.com/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "587-804-9266",
+      "contactType": "customer service",
+      "areaServed": "CA",
+      "availableLanguage": "en"
+    },
+    "sameAs": [
+      "https://www.facebook.com/donelaundry",
+      "https://www.instagram.com/donelaundry", 
+      "https://www.linkedin.com/company/donelaundry"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What areas do you serve in Calgary?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide laundry and dry cleaning services throughout Calgary, Airdrie, Cochrane, Okotoks, and Chestermere. Our pickup and delivery service covers all these areas with free delivery on orders over $25."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does wash and fold service cost?",
+      "acceptedAnswer": {
+        "@type": "Answer", 
+        "text": "Our wash and fold service is priced at $2.50 per pound. We offer standard, delicate, and express same-day options. Minimum order is $15."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer pickup and delivery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! We offer free pickup and delivery throughout Calgary and surrounding areas on orders over $25. You can schedule pickups online or by phone. Pickup times are Monday-Friday 8am-6pm and Saturday 9am-4pm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is your turnaround time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard wash and fold is ready in 24-48 hours. Dry cleaning typically takes 2-3 business days. We offer same-day express service for an additional fee when dropped off before 10am."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you clean wedding dresses?",
+      "acceptedAnswer": {
+        "@type": "Answer", 
+        "text": "Yes, we specialize in wedding dress cleaning and preservation. Our expert team uses gentle, specialized techniques to clean and preserve your wedding dress for years to come."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What payment methods do you accept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We accept cash, all major credit cards, debit cards, and e-transfer. Payment can be made at pickup/delivery or online when scheduling services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer commercial laundry services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide commercial laundry services for hotels, restaurants, spas, salons, and healthcare facilities. We offer volume pricing, reliable pickup/delivery, and quick turnaround times for business customers."
+      }
+    },
+    {
+      "@type": "Question", 
+      "name": "What detergents and chemicals do you use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We use premium, eco-friendly detergents and fabric softeners. For dry cleaning, we use professional-grade solvents that are safe for all fabric types. We can accommodate special requests for hypoallergenic or fragrance-free products."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I schedule a pickup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can schedule a pickup through our website, by calling us at 403-XXX-XXXX, or using our mobile app. Simply select your preferred pickup time and we'll be there. We provide pickup bags and detailed service instructions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you handle delicate fabrics like silk and cashmere?",
+      "acceptedAnswer": {
+        "@type": "Answer", 
+        "text": "Absolutely! We have specialized equipment and expertise for delicate fabrics including silk, cashmere, wool, and linen. Our team is trained in proper care techniques for all fabric types to ensure your garments maintain their quality and appearance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I'm not satisfied with the service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Customer satisfaction is our top priority. If you're not completely satisfied with our service, we'll re-clean your items at no charge or provide a full refund. We stand behind our work with a 100% satisfaction guarantee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer alterations and repairs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer basic alterations and garment repairs including hemming, button replacement, and minor mending. Our experienced seamstresses can handle most alteration needs. Contact us for specific alteration requests and pricing."
+      }
+    }
+  ]
+}

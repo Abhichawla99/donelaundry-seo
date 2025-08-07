@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AggregateRating",
+      "@id": "https://donelaundry.com/#aggregaterating",
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "ratingValue": "4.8",
+      "bestRating": "5",
+      "worstRating": "1", 
+      "reviewCount": "127"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review1",
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Sarah Johnson"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Excellent service! They picked up my laundry and had it back the next day, perfectly clean and folded. The pickup and delivery service is so convenient, especially with my busy schedule. Highly recommend Done Laundry for anyone in Calgary looking for reliable laundry service.",
+      "datePublished": "2024-12-15"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review2", 
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mike Chen"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Best dry cleaning service in Calgary! My business suits always come back looking perfect and professionally pressed. The staff is knowledgeable and the customer service is outstanding. I've been using them for over a year and they never disappoint.",
+      "datePublished": "2024-12-10"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review3",
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Jennifer Liu"
+      },
+      "reviewRating": {
+        "@type": "Rating", 
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "They cleaned my wedding dress beautifully! I was nervous about trusting such a precious garment to anyone, but Done Laundry handled it with care and expertise. The preservation service was worth every penny. Thank you for helping me preserve such important memories!",
+      "datePublished": "2024-11-28"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review4",
+      "itemReviewed": {
+        "@type": "LocalBusiness", 
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "David Martinez"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "4",
+        "bestRating": "5"
+      },
+      "reviewBody": "Great commercial service for our restaurant. They handle all our uniforms and linens efficiently. Pickup and delivery is always on time and the quality is consistent. Pricing is fair for the volume we need processed.",
+      "datePublished": "2024-11-20"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review5",
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Amanda Thompson"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5", 
+        "bestRating": "5"
+      },
+      "reviewBody": "Love the convenience of their app! I can schedule pickups, track my order, and pay online. The wash and fold service is reasonably priced and my clothes always smell fresh and are neatly folded. They serve Airdrie too which is perfect for me.",
+      "datePublished": "2024-11-15"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://donelaundry.com/#review6",
+      "itemReviewed": {
+        "@type": "LocalBusiness",
+        "@id": "https://donelaundry.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Robert Kim"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Professional service with attention to detail. They handle my expensive suits with care and the dry cleaning quality is exceptional. The turnaround time is exactly as promised and the customer service team is always helpful and friendly.",
+      "datePublished": "2024-11-08"
+    }
+  ]
+}

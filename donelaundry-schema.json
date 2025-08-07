@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://donelaundry.com/#business",
+  "name": "Done Laundry",
+  "alternateName": ["Done Laundry Calgary", "Done Laundry Service"],
+  "description": "Professional laundry and dry cleaning service in Calgary. Offering wash & fold, dry cleaning, pickup & delivery, and commercial laundry services throughout Calgary and surrounding areas.",
+  "url": "https://donelaundry.com",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://donelaundry.com/logo.png",
+    "width": 300,
+    "height": 100
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "url": "https://donelaundry.com/images/laundry-service-calgary.jpg",
+      "width": 1200,
+      "height": 630
+    }
+  ],
+  "telephone": "+1-403-XXX-XXXX",
+  "email": "info@donelaundry.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Main Street SW",
+    "addressLocality": "Calgary",
+    "addressRegion": "AB",
+    "postalCode": "T2P 1A1",
+    "addressCountry": "CA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.0447,
+    "longitude": -114.0719
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Calgary",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Alberta"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Airdrie",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Alberta"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Cochrane",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Alberta"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Okotoks",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Alberta"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Chestermere",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Alberta"
+      }
+    }
+  ],
+  "serviceType": ["Laundry Service", "Dry Cleaning", "Commercial Laundry"],
+  "category": "Laundry and Dry Cleaning Service",
+  "openingHours": [
+    "Mo-Fr 07:00-19:00",
+    "Sa 08:00-17:00",
+    "Su 09:00-16:00"
+  ],
+  "priceRange": "$$",
+  "currenciesAccepted": "CAD",
+  "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "E-Transfer"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Laundry Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Wash and Fold Service",
+          "description": "Professional wash and fold service for everyday clothing and linens"
+        }
+      },
+      {
+        "@type": "Offer", 
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Dry Cleaning Service",
+          "description": "Expert dry cleaning for delicate fabrics and professional garments"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service", 
+          "name": "Pickup and Delivery",
+          "description": "Convenient pickup and delivery service throughout Calgary"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Commercial Laundry",
+          "description": "Large-scale commercial laundry services for businesses"
+        }
+      }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "127",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sarah Johnson"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Excellent service! They picked up my laundry and had it back the next day, perfectly clean and folded. Highly recommend Done Laundry for anyone in Calgary."
+    },
+    {
+      "@type": "Review", 
+      "author": {
+        "@type": "Person",
+        "name": "Mike Chen"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Best dry cleaning service in Calgary. My business suits always come back looking perfect. Great customer service too!"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/donelaundrycalgary",
+    "https://www.instagram.com/donelaundrycalgary",
+    "https://twitter.com/donelaundryyyc",
+    "https://www.linkedin.com/company/done-laundry"
+  ]
+}
